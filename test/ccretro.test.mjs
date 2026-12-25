@@ -270,6 +270,9 @@ test('pricing: canonical ids, cache tiers, fast mode, unknown models', async () 
   // 1M each of input, output, cache read, 5m write, 1h write on Opus 5.5 ($4/$20, read $0.20)
   assert.equal(costOf('claude-opus-5-5', { in: M, out: M, cr: M, cc5: M, cc1h: M }), 4 + 20 + 0.2 + 5 + 8);
   assert.equal(costOf('claude-opus-5-5@fast', { in: M, out: 0, cr: 0, cc5: 0, cc1h: 0 }), 8);
+  assert.equal(costOf('claude-opus-5-6', { in: M, out: M, cr: M, cc5: M, cc1h: M }), 4 + 20 + 0.2 + 5 + 8);
+  assert.equal(costOf('claude-fable-5-2@fast', { in: M, out: M, cr: M, cc5: 0, cc1h: 0 }), 16 + 80 + 0.4);
+  assert.equal(costOf('claude-sonnet-5-5', { in: 0, out: 0, cr: M, cc5: 0, cc1h: 0 }), 0.1);
   assert.equal(costOf('claude-unknown-9', { in: M, out: 0, cr: 0, cc5: 0, cc1h: 0 }), null);
   assert.equal(costOf('claude-unknown-9', { in: M, out: 0, cr: 0, cc5: 0, cc1h: 0 }, { 'claude-unknown-9': { in: 1, out: 2 } }), 1);
 });

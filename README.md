@@ -75,7 +75,7 @@ Projects to always exclude, and price overrides, can go in `~/.config/ccretro/co
 }
 ```
 
-Built-in prices are Anthropic's API list prices as of 2026-10-06 (USD per million tokens; cache writes at 1.25x input for the 5-minute TTL and 2x for 1 hour, fast mode at 2x, Claude Haiku 5.5's >100K-prompt tier). Models without a known price are counted as unpriced tokens, not guessed.
+Built-in prices are Anthropic's API list prices as of 2026-12-26 (USD per million tokens; cache writes at 1.25x input for the 5-minute TTL and 2x for 1 hour, fast mode at 2x, Claude Haiku 5.5's >100K-prompt tier). Models without a known price are counted as unpriced tokens, not guessed.
 
 ## The `/ccretro` skill
 
