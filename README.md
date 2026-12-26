@@ -3,6 +3,9 @@
 
 # ccretro
 
+> [!NOTE]
+> ccretro is archived and no longer maintained (2026-12-27). v0.6.2 is the last release. It reads Claude Code's local logs and carries its own price table, so newer models and log formats will not be counted correctly. [ccusage](https://github.com/ccusage/ccusage) is maintained and reports usage and cost.
+
 A monthly-review style retrospective of your Claude Code usage, rendered as a local web page, plus a `/ccretro` skill that turns its suggestions into actual skills, CLAUDE.md lines and hooks.
 
 ```bash
